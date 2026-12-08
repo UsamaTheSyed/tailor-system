@@ -1,0 +1,17 @@
+[
+  {"key":"Lambai / لمبائی","group":"kameez","en":"Length","hint_en":"From the top of the shoulder near the collar to the desired hem.","hint_ur":"کالر کے قریب کندھے کے اوپر سے مطلوبہ دامن تک لمبائی۔"},
+  {"key":"Teera / تیرا","group":"kameez","en":"Shoulder","hint_en":"Across the back, from one shoulder bone to the other.","hint_ur":"کمر کی طرف ایک کندھے کی ہڈی سے دوسرے کندھے کی ہڈی تک۔"},
+  {"key":"Bazu / بازو","group":"kameez","en":"Sleeve length","hint_en":"From the shoulder seam down to the wrist.","hint_ur":"کندھے کی سلائی سے کلائی تک بازو کی لمبائی۔"},
+  {"key":"Mori / Cuff / موری / کف","group":"kameez","en":"Sleeve opening","hint_en":"Sleeve opening width at the wrist; note cuff width separately if needed.","hint_ur":"کلائی پر بازو کے کھلے حصے کی چوڑائی؛ ضرورت ہو تو کف کی چوڑائی بھی الگ لکھیں۔"},
+  {"key":"Gala / Collar / گلا / کالر","group":"kameez","en":"Neckline","hint_en":"Neck circumference for a collar or ban; for ladies, label front and back neck depths separately.","hint_ur":"کالر یا بین کے لیے گلے کا مکمل گھیر؛ زنانہ لباس میں آگے اور پیچھے کی گہرائی الگ نام کے ساتھ لکھیں۔"},
+  {"key":"Chhati / چھاتی","group":"kameez","en":"Chest","hint_en":"Full circumference around the fullest part of the chest.","hint_ur":"چھاتی کے سب سے بھرے حصے کا مکمل گھیر۔"},
+  {"key":"Kamar / کمر","group":"kameez","en":"Waist","hint_en":"Around the narrowest part of the torso.","hint_ur":"جسم کے درمیانی حصے میں کمر کی سب سے تنگ جگہ کا گھیر۔"},
+  {"key":"Hip / ہپ","group":"kameez","en":"Hip","hint_en":"Around the fullest part of the hips, especially for ladies or fitted cuts.","hint_ur":"کولہوں کے سب سے بھرے حصے کا گھیر، خصوصاً زنانہ یا فِٹ لباس کے لیے۔"},
+  {"key":"Ghera / Daman / گھیرا / دامن","group":"kameez","en":"Hem width","hint_en":"Width across the bottom edge of the kameez.","hint_ur":"قمیض کے نچلے کنارے یعنی دامن کی آر پار چوڑائی۔"},
+  {"key":"Mondha / مونڈھا","group":"kameez","en":"Armhole","hint_en":"Armhole circumference or drop; specify which measurement you recorded.","hint_ur":"بازو کے حلقے کا گھیر یا گہرائی؛ ساتھ لکھیں کہ کون سا ناپ لیا ہے۔"},
+  {"key":"Chaak / چاک","group":"kameez","en":"Side slits","hint_en":"Length of the side openings, common in ladies tailoring.","hint_ur":"قمیض کے پہلو میں کھلے چاک کی لمبائی، خصوصاً زنانہ لباس میں۔"},
+  {"key":"Shalwar Lambai / شلوار لمبائی","group":"shalwar","en":"Trouser length","hint_en":"From the waist (drawstring or elastic band) down to the ankle.","hint_ur":"کمر کے ناڑے یا الاسٹک کی پٹی سے ٹخنے تک لمبائی۔"},
+  {"key":"Paincha / Mohri / پائنچہ / موری","group":"shalwar","en":"Bottom opening","hint_en":"Measure flat across half the ankle opening, usually in inches; this is not the full circumference.","hint_ur":"پائنچہ سیدھا رکھ کر ایک طرف کی چوڑائی ناپیں، عموماً انچ میں؛ یہ مکمل گھیر نہیں ہے۔"},
+  {"key":"Gher / Asana / گھیر / آسن","group":"shalwar","en":"Crotch / seat","hint_en":"Record waistband-to-crotch depth and overall shalwar width with separate labels, e.g. depth: 12, width: 28.","hint_ur":"کمر کی پٹی سے آسن کی سلائی تک گہرائی اور شلوار کی مجموعی چوڑائی الگ ناموں سے لکھیں، مثلاً گہرائی: 12، چوڑائی: 28۔"},
+  {"key":"Thigh / ران","group":"shalwar","en":"Thigh","hint_en":"Circumference around the upper leg, for fitted trousers, churidars or straight pants.","hint_ur":"ران کے اوپری حصے کا مکمل گھیر؛ فِٹ پاجامے، چوڑی دار یا سیدھی پینٹ کے لیے۔"}
+]

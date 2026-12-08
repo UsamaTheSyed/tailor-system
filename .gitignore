@@ -1,0 +1,12 @@
+data/
+__pycache__/
+*.pyc
+.test-artifacts/
+.venv/
+.deps/
+.env
+.env.*
+!.env.example
+online/
+*-deploy.tar.gz
+*.zip

@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: tailor-desk
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn 'render_app:create_app()' --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 120
+    healthCheckPath: /healthz
+    disk:
+      name: tailor-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.7
+      - key: TAILOR_DB_PATH
+        value: /var/data/tailor.sqlite3
+      - key: TAILOR_ADMIN_USERNAME
+        value: admin
+      - key: TAILOR_ADMIN_PASSWORD
+        sync: false
+      - key: TAILOR_SESSION_SECRET
+        generateValue: true
+      - key: TZ
+        value: Asia/Karachi
